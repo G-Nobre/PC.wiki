@@ -41,7 +41,7 @@
 
 ## Diagrama de transição entre estados de execução de _Threads_
 
-![](Esquema.png)
+![](https://github.com/G-Nobre/PC/blob/master/Esquema.png)
 
 ## _Scheduler_
 > Atribuir os processadores lógicos disponíveis às _threads_ no estado _ready_ de acordo com a política de _scheduling_ (respeitando restrições na afinidade dos processadores a _threads_).
